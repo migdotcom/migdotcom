@@ -7,6 +7,15 @@ I build AI systems in Python and deploy them on Google Cloud. Two questions driv
 ### [Virtual Referee Assistant](https://github.com/migdotcom/virtual-referee-assistant)
 A jiu-jitsu referee needs more than a foul prediction. The assistant pairs an annotated video frame with an IBJJF rule citation and a confidence estimate. A human referee reviews the call before the system publishes it through Google Cloud Pub/Sub.
 
+```mermaid
+flowchart TD
+    A[Match footage] --> B[Falcon tracking]
+    B --> C[Gemma reasoning + rule retrieval]
+    C --> D{Referee reviews evidence}
+    D -->|Reject| E[Record review only]
+    D -->|Approve or amend| F[Signed call to Pub/Sub]
+```
+
 **Make the call · 30-second walkthrough**
 
 Synthetic example, not live inference. At 00:18 the system flags possible knee reaping. The camera angle obscures the foot. Even with a high confidence score, the draft stays in the referee queue. Choose a verdict to see what happens.
@@ -35,9 +44,29 @@ The signed call goes to the publisher. The model's confidence alone never trigge
 [Inspect the verdict rule](https://github.com/migdotcom/virtual-referee-assistant/blob/main/vra/report/schema.py) · [Trace the publish step](https://github.com/migdotcom/virtual-referee-assistant/blob/main/vra/hitl/server.py)
 
 ### [BirdCLEF+ 2026](https://github.com/migdotcom/birdclef-2026)
-Several animals can call at once in a five-second recording. I distilled a larger audio classifier into an EfficientNet-B0 model that runs on CPU and retains about **93% of the teacher’s score** across a task with 234 target species.
+Several animals can call at once in a five-second recording. I distilled a larger audio classifier into an EfficientNet-B0 model that runs on CPU and retains **92.9% of the teacher’s internal validation macro-F1** across a task with 234 target species.
 
-## Beyond the public repos
+```mermaid
+flowchart TD
+    A[Spectrogram] --> B[EfficientNet-B3 + HuBERT teacher]
+    C[Waveform] --> B
+    B -->|Scores and features| D[EfficientNet-B0 student]
+    E[Training labels] --> D
+    D --> F[CPU serving target]
+    G[New spectrogram] --> F
+```
 
-- **Financial software:** I build read-only QuickBooks integrations and retrieval tools that cite Dominican tax guidance so users can check the source.
-- **Engineering automation:** I use OpenClaw to coordinate coding agents in separate Git worktrees, review their changes, and verify the combined result against a user scenario.
+The student has about **23× fewer parameters**. HuBERT is used in training, not in the serving container.
+
+## How I coordinate engineering work
+
+I use OpenClaw to coordinate coding agents in separate Git worktrees, review their changes, and verify the combined result against a user scenario.
+
+```mermaid
+flowchart LR
+    A[Acceptance scenario] --> B[Isolated Git worktrees]
+    B --> C[Review changes]
+    C --> D{Integration checks}
+    D -->|Fail| B
+    D -->|Pass| E[Demo for acceptance]
+```
