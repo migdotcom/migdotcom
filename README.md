@@ -47,11 +47,13 @@ Several animals can call at once in a five-second recording. I distilled a large
 
 The student has about **23× fewer parameters**. HuBERT is used in training, not in the serving container.
 
-### Warehouse mapping for order picking
+### Warehouse slotting optimizer
 
-A top-down plot can put storage locations on different floors on top of each other. I group coordinates by elevation first, then plot each floor separately so the layout is readable.
+Where should each product go to reduce picking time? The FastAPI service scores SKU–slot pairs using product attributes, demand, items frequently picked together, and slot features.
 
-[![Warehouse mapping architecture](https://raw.githubusercontent.com/migdotcom/migdotcom/e1c9c465ab4c1c7797cebc845d53267b58a8e698/diagrams/warehouse.svg)](https://github.com/migdotcom/migdotcom/blob/main/diagrams/warehouse.drawio)
+For an empty warehouse, the solver excludes infeasible pairs and computes an initial assignment. For an existing warehouse, the engine searches for moves by zone and simulates travel before and after proposed changes. Savings are estimates, not measured production results.
+
+[![Warehouse slotting optimizer architecture](https://raw.githubusercontent.com/migdotcom/migdotcom/main/diagrams/warehouse.svg?v=slotting3)](https://github.com/migdotcom/migdotcom/blob/main/diagrams/warehouse.drawio)
 
 [Editable draw.io source](https://github.com/migdotcom/migdotcom/blob/main/diagrams/warehouse.drawio)
 
