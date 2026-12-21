@@ -1,64 +1,61 @@
 # Miguel Dominguez
 
-I build AI systems in Python and deploy them on Google Cloud. Two questions drive my work: how small can the model be, and what evidence does a person need to trust its output?
+**Cloud & data engineering · AWS · Google Cloud (GCP) · Microsoft Azure**
+
+I work on data synchronization across cloud systems. The question I care about most is what happens when a transfer stops halfway through: how do we resume it, and how do we know the destination is correct?
+
+I also build and test machine learning systems in Python, from wildlife audio classifiers to tools that help a referee review video evidence.
 
 ## Selected projects
 
-### [Virtual Referee Assistant](https://github.com/migdotcom/virtual-referee-assistant)
-A jiu-jitsu referee needs more than a foul prediction. The assistant pairs an annotated video frame with an IBJJF rule citation and a confidence estimate. A human referee reviews the call before the system publishes it through Google Cloud Pub/Sub.
+[Virtual Referee](https://github.com/migdotcom/migdotcom/blob/main/projects/referee.md) · [BirdCLEF](https://github.com/migdotcom/migdotcom/blob/main/projects/birdclef.md) · [Warehouse](https://github.com/migdotcom/migdotcom/blob/main/projects/warehouse.md) · [OpenClaw](https://github.com/migdotcom/migdotcom/blob/main/projects/openclaw.md)
 
-[![Virtual Referee Assistant architecture](https://raw.githubusercontent.com/migdotcom/migdotcom/main/diagrams/referee.svg?v=review21)](https://github.com/migdotcom/migdotcom/blob/main/diagrams/referee.svg)
+### [Virtual Referee Assistant](https://github.com/migdotcom/migdotcom/blob/main/projects/referee.md)
+A jiu-jitsu referee reviews video evidence and rules before a call can reach coaches. I tested what happens when the referee rejects, approves, amends or resubmits a decision.
 
-[Earlier workflow diagram · Draw.io](https://github.com/migdotcom/migdotcom/blob/main/diagrams/referee.drawio)
+[Architecture](https://github.com/migdotcom/migdotcom/blob/main/architecture/referee.svg) · [30-second walkthrough (MP4)](https://raw.githubusercontent.com/migdotcom/migdotcom/main/projects/review.mp4) · [Code](https://github.com/migdotcom/virtual-referee-assistant)
 
-**Make the call · 30-second walkthrough**
+### [BirdCLEF+ 2026](https://github.com/migdotcom/migdotcom/blob/main/projects/birdclef.md)
+I distilled a wildlife audio classifier into a smaller model for CPU inference. The student retained **92.9% of the teacher’s internal validation macro-F1**. The public repo contains the earlier baseline.
 
-Synthetic example, not live inference. At 00:18 the system flags possible knee reaping. The camera angle obscures the foot. Even with a high confidence score, the draft stays in the referee queue. Choose a verdict to see what happens.
+[Architecture](https://github.com/migdotcom/migdotcom/blob/main/architecture/birdclef.svg) · [Distillation example](https://github.com/migdotcom/migdotcom/blob/main/examples/birdclef.py) · [Baseline and results](https://github.com/migdotcom/birdclef-2026)
+
+### [Warehouse slotting optimizer](https://github.com/migdotcom/migdotcom/blob/main/projects/warehouse.md)
+I compare product placements by simulating the same orders under different layouts. The engine is private; the public example shows when relocating stock stops paying off.
+
+[Architecture](https://github.com/migdotcom/migdotcom/blob/main/architecture/warehouse.svg) · [Synthetic benchmark](https://github.com/migdotcom/migdotcom/blob/main/examples/slotting.py)
+
+### [Engineering with OpenClaw](https://github.com/migdotcom/migdotcom/blob/main/projects/openclaw.md)
+I define the acceptance scenario and coordinate one to three coding agents through a lead agent. The case study shows how review caught a mismatch that passing tests missed.
+
+[Architecture](https://github.com/migdotcom/migdotcom/blob/main/architecture/openclaw.svg) · [Review example](https://github.com/migdotcom/migdotcom/blob/main/projects/openclaw.md#what-passing-tests-missed)
+
+## Visual guides
 
 <details>
-<summary>Reject · the evidence is inconclusive</summary>
+<summary>Virtual Referee · Falcon Perception, rule retrieval and human review</summary>
 
-The review is recorded and the draft leaves the queue. No call goes to the coaches. A rejected call and a pending draft both stay off the event bus, but only one still needs review.
+![Virtual Referee architecture](https://raw.githubusercontent.com/migdotcom/migdotcom/main/diagrams/referee.svg?v=review21)
 
 </details>
 
 <details>
-<summary>Amend · a second angle confirms the foul but identifies the other athlete</summary>
+<summary>BirdCLEF · Teacher, student and knowledge distillation</summary>
 
-The referee signs the call with a correction note. The amended verdict and note travel with the original draft so consumers can see what changed.
+![BirdCLEF architecture](https://raw.githubusercontent.com/migdotcom/migdotcom/main/diagrams/birdclef.svg?v=review21)
 
 </details>
 
 <details>
-<summary>Approve · a second angle confirms the original call</summary>
+<summary>Warehouse · Product embeddings and neural scoring</summary>
 
-The signed call goes to the publisher. The model's confidence alone never triggers publication.
+![Warehouse overview](https://raw.githubusercontent.com/migdotcom/migdotcom/main/diagrams/warehouse.svg?v=ml5)
 
 </details>
 
-[Inspect the verdict rule](https://github.com/migdotcom/virtual-referee-assistant/blob/main/vra/report/schema.py) · [Trace the publish step](https://github.com/migdotcom/virtual-referee-assistant/blob/main/vra/hitl/server.py)
+<details>
+<summary>OpenClaw · Parallel work, adversarial review and acceptance</summary>
 
-### [BirdCLEF+ 2026](https://github.com/migdotcom/birdclef-2026)
-Several animals can call at once in a five-second recording. I distilled a larger audio classifier into an EfficientNet-B0 model that runs on CPU and retains **92.9% of the teacher’s internal validation macro-F1** across a task with 234 target species.
+![OpenClaw workflow](https://raw.githubusercontent.com/migdotcom/migdotcom/main/diagrams/openclaw.svg)
 
-[![BirdCLEF+ 2026 architecture](https://raw.githubusercontent.com/migdotcom/migdotcom/main/diagrams/birdclef.svg?v=review21)](https://github.com/migdotcom/migdotcom/blob/main/diagrams/birdclef.svg)
-
-[Earlier workflow diagram · Draw.io](https://github.com/migdotcom/migdotcom/blob/main/diagrams/birdclef.drawio)
-
-The student has about **23× fewer parameters**. HuBERT is used in training, not in the serving container.
-
-### Warehouse slotting optimizer
-
-I use product embeddings and neural scoring to compare storage locations, then simulate picking trips to estimate whether a change saves time.
-
-[![Warehouse ML: product embeddings, neural scoring and sequential planning](https://raw.githubusercontent.com/migdotcom/migdotcom/main/diagrams/warehouse.svg?v=ml5)](https://github.com/migdotcom/migdotcom/blob/main/diagrams/warehouse.drawio)
-
-[Editable draw.io source](https://github.com/migdotcom/migdotcom/blob/main/diagrams/warehouse.drawio)
-
-## How I coordinate engineering work
-
-I use OpenClaw to coordinate one to three coding agents in separate Git worktrees. Coder 1 and Coder 2 work in parallel or challenge each other’s implementation. Coder 3 handles UI. Foreman Jacques integrates the changes and checks them against my acceptance scenario.
-
-[![OpenClaw engineering workflow architecture](https://raw.githubusercontent.com/migdotcom/migdotcom/e1c9c465ab4c1c7797cebc845d53267b58a8e698/diagrams/openclaw.svg)](https://github.com/migdotcom/migdotcom/blob/main/diagrams/openclaw.drawio)
-
-[Editable draw.io source](https://github.com/migdotcom/migdotcom/blob/main/diagrams/openclaw.drawio)
+</details>
