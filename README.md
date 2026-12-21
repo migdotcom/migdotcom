@@ -8,7 +8,7 @@ When a pipeline stops halfway through, how do we know what arrived and how do we
 
 ## Selected projects
 
-[Virtual Referee](#virtual-referee-assistant) · [BirdCLEF](#birdclef-2026) · [Warehouse](#warehouse-slotting-optimizer) · [OpenClaw](#engineering-with-openclaw)
+[Virtual Referee](#user-content-virtual-referee-assistant) · [BirdCLEF](#user-content-birdclef-2026) · [Warehouse](#user-content-warehouse-slotting-optimizer) · [OpenClaw](#user-content-engineering-with-openclaw)
 
 ### Virtual Referee Assistant
 
