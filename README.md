@@ -4,7 +4,7 @@
 
 I’m a senior software engineer working across **AWS, Google Cloud (GCP) and Microsoft Azure**. I learned system design on an integrations and data pipelines team. Today I lead teams that build and operate data platforms for real-time integration and event streaming.
 
-When a pipeline stops halfway through, how do we know what arrived and how do we recover? Try [Replay Lab](https://github.com/migdotcom/migdotcom/tree/main/projects/replay-lab) — my local demo crashes a worker after it saves an order but before it acknowledges receipt. The retry makes five deliveries for four orders. The total stays at **$27.00**.
+I enjoy working with people to understand a business problem and taking a design from the first sketch into production. In my independent projects, I use machine learning to identify wildlife from sound, help referees review match footage, and find better ways to organize warehouses.
 
 ## Selected projects
 
