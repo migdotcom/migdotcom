@@ -7,7 +7,7 @@ I build AI systems in Python and deploy them on Google Cloud. Two questions driv
 ### [Virtual Referee Assistant](https://github.com/migdotcom/virtual-referee-assistant)
 A jiu-jitsu referee needs more than a foul prediction. The assistant pairs an annotated video frame with an IBJJF rule citation and a confidence estimate. A human referee reviews the call before the system publishes it through Google Cloud Pub/Sub.
 
-[![Virtual Referee Assistant: Track athletes → Draft a call → Review evidence → Publish the call](https://raw.githubusercontent.com/migdotcom/migdotcom/main/diagrams/referee.svg)](https://github.com/migdotcom/migdotcom/blob/main/diagrams/referee.drawio)
+[![Virtual Referee Assistant architecture](https://raw.githubusercontent.com/migdotcom/migdotcom/main/diagrams/referee.svg?v=crew2)](https://github.com/migdotcom/migdotcom/blob/main/diagrams/referee.drawio)
 
 [Editable draw.io source](https://github.com/migdotcom/migdotcom/blob/main/diagrams/referee.drawio)
 
@@ -41,7 +41,7 @@ The signed call goes to the publisher. The model's confidence alone never trigge
 ### [BirdCLEF+ 2026](https://github.com/migdotcom/birdclef-2026)
 Several animals can call at once in a five-second recording. I distilled a larger audio classifier into an EfficientNet-B0 model that runs on CPU and retains **92.9% of the teacher’s internal validation macro-F1** across a task with 234 target species.
 
-[![BirdCLEF+ 2026: Audio views → Teacher model → Distillation → Student model](https://raw.githubusercontent.com/migdotcom/migdotcom/main/diagrams/birdclef.svg)](https://github.com/migdotcom/migdotcom/blob/main/diagrams/birdclef.drawio)
+[![BirdCLEF+ 2026 architecture](https://raw.githubusercontent.com/migdotcom/migdotcom/main/diagrams/birdclef.svg?v=crew2)](https://github.com/migdotcom/migdotcom/blob/main/diagrams/birdclef.drawio)
 
 [Editable draw.io source](https://github.com/migdotcom/migdotcom/blob/main/diagrams/birdclef.drawio)
 
@@ -51,14 +51,14 @@ The student has about **23× fewer parameters**. HuBERT is used in training, not
 
 A top-down plot can put storage locations on different floors on top of each other. I group coordinates by elevation first, then plot each floor separately so the layout is readable.
 
-[![Warehouse mapping: Load tables → Parse coordinates → Group by floor → Plot the layout](https://raw.githubusercontent.com/migdotcom/migdotcom/main/diagrams/warehouse.svg)](https://github.com/migdotcom/migdotcom/blob/main/diagrams/warehouse.drawio)
+[![Warehouse mapping architecture](https://raw.githubusercontent.com/migdotcom/migdotcom/main/diagrams/warehouse.svg?v=crew2)](https://github.com/migdotcom/migdotcom/blob/main/diagrams/warehouse.drawio)
 
 [Editable draw.io source](https://github.com/migdotcom/migdotcom/blob/main/diagrams/warehouse.drawio)
 
 ## How I coordinate engineering work
 
-I use OpenClaw to coordinate one to three coding agents in separate Git worktrees, review their changes, and verify the combined result against a user scenario.
+I use OpenClaw to coordinate one to three coding agents in separate Git worktrees. Coder 1 and Coder 2 work in parallel or challenge each other’s implementation. Coder 3 handles UI. Foreman Jacques integrates the changes and checks them against my acceptance scenario.
 
-[![OpenClaw engineering workflow: Define success → Split the work → Integrate → Demonstrate](https://raw.githubusercontent.com/migdotcom/migdotcom/main/diagrams/openclaw.svg)](https://github.com/migdotcom/migdotcom/blob/main/diagrams/openclaw.drawio)
+[![OpenClaw engineering workflow architecture](https://raw.githubusercontent.com/migdotcom/migdotcom/main/diagrams/openclaw.svg?v=crew2)](https://github.com/migdotcom/migdotcom/blob/main/diagrams/openclaw.drawio)
 
 [Editable draw.io source](https://github.com/migdotcom/migdotcom/blob/main/diagrams/openclaw.drawio)
