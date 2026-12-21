@@ -1,10 +1,14 @@
 # Miguel Dominguez
 
-**Cloud and data engineering · Systems integration · Applied machine learning**
+**Computer Scientist · Senior Software Engineer · Distributed Systems & AI**
 
-I’m a senior software engineer working across **AWS, Google Cloud (GCP) and Microsoft Azure**. I learned system design on an integrations and data pipelines team. Today I lead teams that build and operate data platforms for real-time integration and event streaming.
+I lead teams that design, build, and operate enterprise data infrastructure across North America and Europe.
 
-I enjoy working with people to understand a business problem and taking a design from the first sketch into production. In my independent projects, I use machine learning to identify wildlife from sound, help referees review match footage, and find better ways to organize warehouses.
+My background is in distributed systems, real-time data integration, and cloud architecture. I enjoy bringing people together to solve difficult problems and taking systems from an initial idea through production.
+
+I consider myself a scientist. Much of my independent work revolves around machine learning, reinforcement learning, and data-driven systems design. I’m particularly interested in computational efficiency and advancing open-source AI.
+
+**I want to spend my career building things that move humanity forward.**
 
 ## Selected projects
 
