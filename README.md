@@ -2,60 +2,50 @@
 
 **Cloud and data engineering · Systems integration · Applied machine learning**
 
-I learned system design working with an integrations and data pipelines team. Today I work across **AWS, Google Cloud (GCP) and Microsoft Azure**. When designing a pipeline, I start with a question: if a run fails halfway through, how do we recover and verify what reached the other end?
+I’m a senior software engineer working across **AWS, Google Cloud (GCP) and Microsoft Azure**. I learned system design on an integrations and data pipelines team. Today I lead teams that build and operate data platforms for real-time integration and event streaming.
 
-I bring that same focus on verification to my Python and machine learning projects. How much does a smaller model retain? What evidence should a referee see before signing a call?
+When a pipeline stops halfway through, how do we know what arrived and how do we recover? That focus on reliability also shapes my independent work in machine learning, optimization and developer tools.
 
 ## Selected projects
 
-[Virtual Referee](https://github.com/migdotcom/migdotcom/blob/main/projects/referee.md) · [BirdCLEF](https://github.com/migdotcom/migdotcom/blob/main/projects/birdclef.md) · [Warehouse](https://github.com/migdotcom/migdotcom/blob/main/projects/warehouse.md) · [OpenClaw](https://github.com/migdotcom/migdotcom/blob/main/projects/openclaw.md)
+[Virtual Referee](#virtual-referee-assistant) · [BirdCLEF](#birdclef-2026) · [Warehouse](#warehouse-slotting-optimizer) · [OpenClaw](#engineering-with-openclaw)
 
-### [Virtual Referee Assistant](https://github.com/migdotcom/migdotcom/blob/main/projects/referee.md)
+### Virtual Referee Assistant
+
 A jiu-jitsu referee reviews video evidence and rules before a call can reach coaches. I tested what happens when the referee rejects, approves, amends or resubmits a decision.
 
-[Architecture](https://github.com/migdotcom/migdotcom/blob/main/architecture/referee.svg) · [30-second walkthrough (MP4)](https://raw.githubusercontent.com/migdotcom/migdotcom/main/projects/review.mp4) · [Code](https://github.com/migdotcom/virtual-referee-assistant)
+[Technical notes](https://github.com/migdotcom/migdotcom/blob/main/projects/referee.md) · [Code](https://github.com/migdotcom/virtual-referee-assistant)
 
-### [BirdCLEF+ 2026](https://github.com/migdotcom/migdotcom/blob/main/projects/birdclef.md)
+![Virtual Referee Assistant: Falcon perception, rule retrieval and human review](https://raw.githubusercontent.com/migdotcom/migdotcom/main/diagrams/referee.svg?v=review21)
+
+![Virtual Referee Assistant technical architecture](https://raw.githubusercontent.com/migdotcom/migdotcom/main/architecture/referee.svg)
+
+### BirdCLEF+ 2026
+
 I distilled a wildlife audio classifier into a smaller model for CPU inference. The student retained **92.9% of the teacher’s internal validation macro-F1**. The public repo contains the earlier baseline.
 
-[Architecture](https://github.com/migdotcom/migdotcom/blob/main/architecture/birdclef.svg) · [Distillation example](https://github.com/migdotcom/migdotcom/blob/main/examples/birdclef.py) · [Baseline and results](https://github.com/migdotcom/birdclef-2026)
+[Technical notes](https://github.com/migdotcom/migdotcom/blob/main/projects/birdclef.md) · [Distillation example](https://github.com/migdotcom/migdotcom/blob/main/examples/birdclef.py) · [Baseline and results](https://github.com/migdotcom/birdclef-2026)
 
-### [Warehouse slotting optimizer](https://github.com/migdotcom/migdotcom/blob/main/projects/warehouse.md)
+![BirdCLEF+ 2026: Teacher and student networks with three distillation losses](https://raw.githubusercontent.com/migdotcom/migdotcom/main/diagrams/birdclef.svg?v=review21)
+
+![BirdCLEF+ 2026 technical architecture](https://raw.githubusercontent.com/migdotcom/migdotcom/main/architecture/birdclef.svg)
+
+### Warehouse slotting optimizer
+
 I compare product placements by simulating the same orders under different layouts. The engine is private; the public example shows when relocating stock stops paying off.
 
-[Architecture](https://github.com/migdotcom/migdotcom/blob/main/architecture/warehouse.svg) · [Synthetic benchmark](https://github.com/migdotcom/migdotcom/blob/main/examples/slotting.py)
+[Technical notes](https://github.com/migdotcom/migdotcom/blob/main/projects/warehouse.md) · [Synthetic benchmark](https://github.com/migdotcom/migdotcom/blob/main/examples/slotting.py)
 
-### [Engineering with OpenClaw](https://github.com/migdotcom/migdotcom/blob/main/projects/openclaw.md)
+![Warehouse slotting optimizer: Product embeddings and neural scoring](https://raw.githubusercontent.com/migdotcom/migdotcom/main/diagrams/warehouse.svg?v=ml5)
+
+![Warehouse slotting optimizer technical architecture](https://raw.githubusercontent.com/migdotcom/migdotcom/main/architecture/warehouse.svg)
+
+### Engineering with OpenClaw
+
 I define the acceptance scenario and coordinate one to three coding agents through a lead agent. The case study shows how review caught a mismatch that passing tests missed.
 
-[Architecture](https://github.com/migdotcom/migdotcom/blob/main/architecture/openclaw.svg) · [Review example](https://github.com/migdotcom/migdotcom/blob/main/projects/openclaw.md#what-passing-tests-missed)
+[Technical notes](https://github.com/migdotcom/migdotcom/blob/main/projects/openclaw.md) · [Review example](https://github.com/migdotcom/migdotcom/blob/main/projects/openclaw.md#what-passing-tests-missed)
 
-## Visual guides
+![Engineering with OpenClaw: Parallel work, adversarial review and acceptance](https://raw.githubusercontent.com/migdotcom/migdotcom/main/diagrams/openclaw.svg)
 
-<details>
-<summary>Virtual Referee · Falcon Perception, rule retrieval and human review</summary>
-
-![Virtual Referee architecture](https://raw.githubusercontent.com/migdotcom/migdotcom/main/diagrams/referee.svg?v=review21)
-
-</details>
-
-<details>
-<summary>BirdCLEF · Teacher, student and knowledge distillation</summary>
-
-![BirdCLEF architecture](https://raw.githubusercontent.com/migdotcom/migdotcom/main/diagrams/birdclef.svg?v=review21)
-
-</details>
-
-<details>
-<summary>Warehouse · Product embeddings and neural scoring</summary>
-
-![Warehouse overview](https://raw.githubusercontent.com/migdotcom/migdotcom/main/diagrams/warehouse.svg?v=ml5)
-
-</details>
-
-<details>
-<summary>OpenClaw · Parallel work, adversarial review and acceptance</summary>
-
-![OpenClaw workflow](https://raw.githubusercontent.com/migdotcom/migdotcom/main/diagrams/openclaw.svg)
-
-</details>
+![Engineering with OpenClaw technical architecture](https://raw.githubusercontent.com/migdotcom/migdotcom/main/architecture/openclaw.svg)
