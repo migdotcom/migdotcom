@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="600" viewBox="0 0 1440 600" role="img" aria-labelledby="svg-title svg-desc">
+  <title id="svg-title">BirdCLEF+ 2026</title>
+  <desc id="svg-desc">Wildlife audio · From a two-branch teacher to a CPU serving target</desc>
+  <rect width="1440" height="600" fill="#ffffff" />
+  <line x1="380" y1="372" x2="396" y2="372" stroke="#9ba9bc" stroke-width="2" />
+  <line x1="712" y1="372" x2="728" y2="372" stroke="#9ba9bc" stroke-width="2" />
+  <line x1="1044" y1="372" x2="1060" y2="372" stroke="#9ba9bc" stroke-width="2" />
+  <rect x="64" y="52" width="44" height="6" rx="3" fill="#5446d9" stroke="none" />
+  <text x="64" y="104.0" dominant-baseline="central" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="700" fill="#17233b">BirdCLEF+ 2026</text>
+  <text x="64" y="156.0" dominant-baseline="central" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" fill="#56647b">Wildlife audio · From a two-branch teacher to a CPU serving target</text>
+  <rect x="64" y="250" width="316" height="244" rx="16" fill="#f0eeff" stroke="#dce3ed" />
+  <rect x="88" y="274" width="46" height="46" rx="12" fill="#5446d9" stroke="none" />
+  <text x="111.0" y="297.0" dominant-baseline="central" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#ffffff">01</text>
+  <text x="88" y="361.0" dominant-baseline="central" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#5446d9">Audio views</text>
+  <text x="88" y="404.0" dominant-baseline="central" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#56647b">Spectrogram + waveform</text>
+  <rect x="88" y="458" width="100" height="7" rx="2" fill="#5446d9" stroke="none" />
+  <rect x="396" y="250" width="316" height="244" rx="16" fill="#e5f7f5" stroke="#dce3ed" />
+  <rect x="420" y="274" width="46" height="46" rx="12" fill="#007f86" stroke="none" />
+  <text x="443.0" y="297.0" dominant-baseline="central" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#ffffff">02</text>
+  <text x="420" y="361.0" dominant-baseline="central" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#007f86">Teacher model</text>
+  <text x="420" y="404.0" dominant-baseline="central" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#56647b">EfficientNet-B3 + HuBERT</text>
+  <rect x="420" y="458" width="100" height="7" rx="2" fill="#007f86" stroke="none" />
+  <rect x="728" y="250" width="316" height="244" rx="16" fill="#fff1e9" stroke="#dce3ed" />
+  <rect x="752" y="274" width="46" height="46" rx="12" fill="#bd4a1d" stroke="none" />
+  <text x="775.0" y="297.0" dominant-baseline="central" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#ffffff">03</text>
+  <text x="752" y="361.0" dominant-baseline="central" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#bd4a1d">Distillation</text>
+  <text x="752" y="404.0" dominant-baseline="central" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#56647b">Labels, scores and features</text>
+  <rect x="752" y="458" width="100" height="7" rx="2" fill="#bd4a1d" stroke="none" />
+  <rect x="1060" y="250" width="316" height="244" rx="16" fill="#fcebf4" stroke="#dce3ed" />
+  <rect x="1084" y="274" width="46" height="46" rx="12" fill="#a42e70" stroke="none" />
+  <text x="1107.0" y="297.0" dominant-baseline="central" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#ffffff">04</text>
+  <text x="1084" y="361.0" dominant-baseline="central" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#a42e70">Student model</text>
+  <text x="1084" y="404.0" dominant-baseline="central" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#56647b">EfficientNet-B0 · CPU</text>
+  <rect x="1084" y="458" width="100" height="7" rx="2" fill="#a42e70" stroke="none" />
+</svg>

@@ -7,14 +7,9 @@ I build AI systems in Python and deploy them on Google Cloud. Two questions driv
 ### [Virtual Referee Assistant](https://github.com/migdotcom/virtual-referee-assistant)
 A jiu-jitsu referee needs more than a foul prediction. The assistant pairs an annotated video frame with an IBJJF rule citation and a confidence estimate. A human referee reviews the call before the system publishes it through Google Cloud Pub/Sub.
 
-```mermaid
-flowchart TD
-    A[Match footage] --> B[Falcon tracking]
-    B --> C[Gemma reasoning + rule retrieval]
-    C --> D{Referee reviews evidence}
-    D -->|Reject| E[Record review only]
-    D -->|Approve or amend| F[Signed call to Pub/Sub]
-```
+[![Virtual Referee Assistant: Track athletes → Draft a call → Review evidence → Publish the call](https://raw.githubusercontent.com/migdotcom/migdotcom/main/diagrams/referee.svg)](https://github.com/migdotcom/migdotcom/blob/main/diagrams/referee.drawio)
+
+[Editable draw.io source](https://github.com/migdotcom/migdotcom/blob/main/diagrams/referee.drawio)
 
 **Make the call · 30-second walkthrough**
 
@@ -46,27 +41,24 @@ The signed call goes to the publisher. The model's confidence alone never trigge
 ### [BirdCLEF+ 2026](https://github.com/migdotcom/birdclef-2026)
 Several animals can call at once in a five-second recording. I distilled a larger audio classifier into an EfficientNet-B0 model that runs on CPU and retains **92.9% of the teacher’s internal validation macro-F1** across a task with 234 target species.
 
-```mermaid
-flowchart TD
-    A[Spectrogram] --> B[EfficientNet-B3 + HuBERT teacher]
-    C[Waveform] --> B
-    B -->|Scores and features| D[EfficientNet-B0 student]
-    E[Training labels] --> D
-    D --> F[CPU serving target]
-    G[New spectrogram] --> F
-```
+[![BirdCLEF+ 2026: Audio views → Teacher model → Distillation → Student model](https://raw.githubusercontent.com/migdotcom/migdotcom/main/diagrams/birdclef.svg)](https://github.com/migdotcom/migdotcom/blob/main/diagrams/birdclef.drawio)
+
+[Editable draw.io source](https://github.com/migdotcom/migdotcom/blob/main/diagrams/birdclef.drawio)
 
 The student has about **23× fewer parameters**. HuBERT is used in training, not in the serving container.
 
+### Warehouse mapping for order picking
+
+A top-down plot can put storage locations on different floors on top of each other. I group coordinates by elevation first, then plot each floor separately so the layout is readable.
+
+[![Warehouse mapping: Load tables → Parse coordinates → Group by floor → Plot the layout](https://raw.githubusercontent.com/migdotcom/migdotcom/main/diagrams/warehouse.svg)](https://github.com/migdotcom/migdotcom/blob/main/diagrams/warehouse.drawio)
+
+[Editable draw.io source](https://github.com/migdotcom/migdotcom/blob/main/diagrams/warehouse.drawio)
+
 ## How I coordinate engineering work
 
-I use OpenClaw to coordinate coding agents in separate Git worktrees, review their changes, and verify the combined result against a user scenario.
+I use OpenClaw to coordinate one to three coding agents in separate Git worktrees, review their changes, and verify the combined result against a user scenario.
 
-```mermaid
-flowchart LR
-    A[Acceptance scenario] --> B[Isolated Git worktrees]
-    B --> C[Review changes]
-    C --> D{Integration checks}
-    D -->|Fail| B
-    D -->|Pass| E[Demo for acceptance]
-```
+[![OpenClaw engineering workflow: Define success → Split the work → Integrate → Demonstrate](https://raw.githubusercontent.com/migdotcom/migdotcom/main/diagrams/openclaw.svg)](https://github.com/migdotcom/migdotcom/blob/main/diagrams/openclaw.drawio)
+
+[Editable draw.io source](https://github.com/migdotcom/migdotcom/blob/main/diagrams/openclaw.drawio)

@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="birdclef" name="BirdCLEF+ 2026">
+    <mxGraphModel dx="1440" dy="600" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1440" pageHeight="600" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="top-accent" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=0;fillColor=#5446d9;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="64" y="52" width="44" height="6" as="geometry" />
+        </mxCell>
+        <mxCell id="title" value="BirdCLEF+ 2026" style="text;html=0;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=36;fontColor=#17233b;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="64" y="78" width="1312" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="Wildlife audio · From a two-branch teacher to a CPU serving target" style="text;html=0;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=20;fontColor=#56647b;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="64" y="140" width="1312" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="card-0" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=0;fillColor=#f0eeff;strokeColor=#dce3ed;" vertex="1" parent="1">
+          <mxGeometry x="64" y="250" width="316" height="244" as="geometry" />
+        </mxCell>
+        <mxCell id="badge-0" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=0;fillColor=#5446d9;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="88" y="274" width="46" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="number-0" value="01" style="text;html=0;whiteSpace=nowrap;overflow=visible;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=19;fontColor=#ffffff;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="88" y="274" width="46" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="heading-0" value="Audio views" style="text;html=0;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=25;fontColor=#5446d9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="88" y="346" width="268" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="detail-0" value="Spectrogram + waveform" style="text;html=0;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=19;fontColor=#56647b;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="88" y="390" width="268" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="bar-0" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=0;fillColor=#5446d9;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="88" y="458" width="100" height="7" as="geometry" />
+        </mxCell>
+        <mxCell id="card-1" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=0;fillColor=#e5f7f5;strokeColor=#dce3ed;" vertex="1" parent="1">
+          <mxGeometry x="396" y="250" width="316" height="244" as="geometry" />
+        </mxCell>
+        <mxCell id="badge-1" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=0;fillColor=#007f86;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="420" y="274" width="46" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="number-1" value="02" style="text;html=0;whiteSpace=nowrap;overflow=visible;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=19;fontColor=#ffffff;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="420" y="274" width="46" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="heading-1" value="Teacher model" style="text;html=0;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=25;fontColor=#007f86;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="420" y="346" width="268" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="detail-1" value="EfficientNet-B3 + HuBERT" style="text;html=0;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=19;fontColor=#56647b;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="420" y="390" width="268" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="bar-1" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=0;fillColor=#007f86;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="420" y="458" width="100" height="7" as="geometry" />
+        </mxCell>
+        <mxCell id="card-2" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=0;fillColor=#fff1e9;strokeColor=#dce3ed;" vertex="1" parent="1">
+          <mxGeometry x="728" y="250" width="316" height="244" as="geometry" />
+        </mxCell>
+        <mxCell id="badge-2" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=0;fillColor=#bd4a1d;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="752" y="274" width="46" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="number-2" value="03" style="text;html=0;whiteSpace=nowrap;overflow=visible;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=19;fontColor=#ffffff;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="752" y="274" width="46" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="heading-2" value="Distillation" style="text;html=0;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=25;fontColor=#bd4a1d;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="752" y="346" width="268" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="detail-2" value="Labels, scores and features" style="text;html=0;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=19;fontColor=#56647b;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="752" y="390" width="268" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="bar-2" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=0;fillColor=#bd4a1d;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="752" y="458" width="100" height="7" as="geometry" />
+        </mxCell>
+        <mxCell id="card-3" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=0;fillColor=#fcebf4;strokeColor=#dce3ed;" vertex="1" parent="1">
+          <mxGeometry x="1060" y="250" width="316" height="244" as="geometry" />
+        </mxCell>
+        <mxCell id="badge-3" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=0;fillColor=#a42e70;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1084" y="274" width="46" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="number-3" value="04" style="text;html=0;whiteSpace=nowrap;overflow=visible;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=19;fontColor=#ffffff;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1084" y="274" width="46" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="heading-3" value="Student model" style="text;html=0;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=25;fontColor=#a42e70;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1084" y="346" width="268" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="detail-3" value="EfficientNet-B0 · CPU" style="text;html=0;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=19;fontColor=#56647b;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="1084" y="390" width="268" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="bar-3" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=0;fillColor=#a42e70;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1084" y="458" width="100" height="7" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-1" value="" style="edgeStyle=none;rounded=0;html=0;strokeColor=#9ba9bc;strokeWidth=2;endArrow=none;exitX=1;exitY=0.5;exitPerimeter=1;entryX=0;entryY=0.5;entryPerimeter=1;" edge="1" parent="1" source="card-0" target="card-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-2" value="" style="edgeStyle=none;rounded=0;html=0;strokeColor=#9ba9bc;strokeWidth=2;endArrow=none;exitX=1;exitY=0.5;exitPerimeter=1;entryX=0;entryY=0.5;entryPerimeter=1;" edge="1" parent="1" source="card-1" target="card-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-3" value="" style="edgeStyle=none;rounded=0;html=0;strokeColor=#9ba9bc;strokeWidth=2;endArrow=none;exitX=1;exitY=0.5;exitPerimeter=1;entryX=0;entryY=0.5;entryPerimeter=1;" edge="1" parent="1" source="card-2" target="card-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
