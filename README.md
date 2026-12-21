@@ -2,11 +2,11 @@
 
 **Computer Scientist · Senior Software Engineer · Distributed Systems & AI**
 
-I lead teams that design, build, and operate enterprise data infrastructure across North America and Europe. On peak business days, these systems process billions of data changes.
+I lead teams that build and run data systems across North America and Europe. On our busiest days, those systems process billions of data changes.
 
-My background is in distributed systems, real-time data integration, and cloud architecture. I enjoy bringing people together to solve difficult problems and taking systems from an initial idea through production.
+Most of my work is in distributed systems, real-time data integration, and cloud architecture. My favorite part is sitting down with the people who know a problem best, figuring out what to build together, and seeing them use it.
 
-I consider myself a scientist. Much of my independent work revolves around machine learning, reinforcement learning, and data-driven systems design. I’m particularly interested in computational efficiency and advancing open-source AI.
+I’m a scientist at heart. One question I’ve been exploring is how much a small model can learn from a much larger one. For BirdCLEF, that meant teaching a model to recognize wildlife sounds on a CPU. I’m also interested in reinforcement learning and making open-source AI more efficient to run.
 
 **I want to spend my career building things that move humanity forward.**
 
