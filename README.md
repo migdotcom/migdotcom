@@ -2,7 +2,7 @@
 
 **Computer Scientist · Senior Software Engineer · Distributed Systems & AI**
 
-I lead teams that design, build, and operate enterprise data infrastructure across North America and Europe.
+I lead teams that design, build, and operate enterprise data infrastructure across North America and Europe. On peak business days, these systems process billions of data changes.
 
 My background is in distributed systems, real-time data integration, and cloud architecture. I enjoy bringing people together to solve difficult problems and taking systems from an initial idea through production.
 
