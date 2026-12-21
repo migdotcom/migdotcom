@@ -1,10 +1,10 @@
 # Miguel Dominguez
 
-**Cloud & data engineering · AWS · Google Cloud (GCP) · Microsoft Azure**
+**Cloud and data engineering · Systems integration · Applied machine learning**
 
-I work on data synchronization across cloud systems. The question I care about most is what happens when a transfer stops halfway through: how do we resume it, and how do we know the destination is correct?
+I learned system design working with an integrations and data pipelines team. Today I work across **AWS, Google Cloud (GCP) and Microsoft Azure**. When designing a pipeline, I start with a question: if a run fails halfway through, how do we recover and verify what reached the other end?
 
-I also build and test machine learning systems in Python, from wildlife audio classifiers to tools that help a referee review video evidence.
+I bring that same focus on verification to my Python and machine learning projects. How much does a smaller model retain? What evidence should a referee see before signing a call?
 
 ## Selected projects
 
