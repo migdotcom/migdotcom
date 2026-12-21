@@ -49,13 +49,17 @@ The student has about **23× fewer parameters**. HuBERT is used in training, not
 
 ### Warehouse slotting optimizer
 
-Where should each product go to reduce picking time? The FastAPI service scores SKU–slot pairs using product attributes, demand, items frequently picked together, and slot features.
+**Which products should move, where should they go, and how much picking time could that save?**
 
-For an empty warehouse, the solver excludes infeasible pairs and computes an initial assignment. For an existing warehouse, the engine searches for moves by zone and simulates travel before and after proposed changes. Savings are estimates, not measured production results.
+In an empty warehouse, the engine assigns products to suitable slots. In a working warehouse, it looks for changes worth making. Suppose tape and boxes often appear on the same order. Putting them closer together sounds useful, but it might also make other orders slower.
 
-[![Warehouse slotting optimizer architecture](https://raw.githubusercontent.com/migdotcom/migdotcom/main/diagrams/warehouse.svg?v=slotting3)](https://github.com/migdotcom/migdotcom/blob/main/diagrams/warehouse.drawio)
+[![Warehouse slotting optimizer architecture](https://raw.githubusercontent.com/migdotcom/migdotcom/main/diagrams/warehouse.svg?v=decision4)](https://github.com/migdotcom/migdotcom/blob/main/diagrams/warehouse.drawio)
 
 [Editable draw.io source](https://github.com/migdotcom/migdotcom/blob/main/diagrams/warehouse.drawio)
+
+The ranking picks changes to test. The simulation checks whether they help across the whole set of orders. For example, if a change saves 6 seconds per order across 1,200 orders a day, that adds up to **2 hours of estimated daily picking time**. The team still decides whether the savings justify the work of relocating stock.
+
+*Illustrative figures, not production results. Without order history, the engine can suggest moves but cannot estimate savings.*
 
 ## How I coordinate engineering work
 
