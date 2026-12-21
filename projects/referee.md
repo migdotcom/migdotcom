@@ -29,3 +29,24 @@ The test submits synthetic drafts to the real review handler, using in-memory su
 - **Submit again:** The handler returns HTTP 404. This checks sequential retries, not concurrent delivery.
 
 [Inspect the verdict rule](https://github.com/migdotcom/virtual-referee-assistant/blob/main/vra/report/schema.py) · [Trace the publish step](https://github.com/migdotcom/virtual-referee-assistant/blob/main/vra/hitl/server.py)
+
+## When does overlap mislead?
+
+Two leg boxes can overlap because of camera perspective. Conversely, a tracker can give two athletes the same ID and suppress a review worth having. [This evaluation](../examples/referee_eval.py) exercises the [public candidate detector](https://github.com/migdotcom/virtual-referee-assistant/blob/0b4422ce37740ce0ce660ffd40c9741145b59b21/vra/fouls/reaping.py) at its 0.15 overlap threshold. It does not run Falcon or judge whether a foul occurred.
+
+Download `referee_eval.py` one directory above the same VRA checkout used for the review test. From that checkout:
+
+```sh
+PYTHONPATH=. uv run python ../referee_eval.py
+```
+
+Nine deliberately constructed cases ask **should a person inspect this frame?** The detector flagged three of six intended reviews, missed three, and flagged two of three cases that did not need review. One case was correctly skipped. The script names each miss and false alarm. These counts describe the chosen fixtures only, not real-match precision or recall.
+
+### Score independently labeled frames
+
+Have a reviewer mark frames for inspection without seeing the detector output. Use a held-out set of matches, freeze the threshold before testing, and include negative frames. Give every frame a unique ID across matches. Prepare two local CSVs:
+
+- `labels.csv`: columns `frame,label,notes`. Label 1 means review needed; 0 means skip. Notes may be empty.
+- `predictions.csv`: columns `frame,prediction`. Use 1 if the detector fired and 0 otherwise.
+
+Run `python3 referee_eval.py labels.csv predictions.csv` using only the standard library. Frame IDs must match exactly after trimming. Duplicate IDs, missing frames and blank labels stop scoring. The report gives the confusion counts, precision, recall and individual errors. A missing denominator is reported as undefined. No match footage or individual annotations are included here.

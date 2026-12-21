@@ -4,7 +4,7 @@
 
 I’m a senior software engineer working across **AWS, Google Cloud (GCP) and Microsoft Azure**. I learned system design on an integrations and data pipelines team. Today I lead teams that build and operate data platforms for real-time integration and event streaming.
 
-When a pipeline stops halfway through, how do we know what arrived and how do we recover? That focus on reliability also shapes my independent work in machine learning, optimization and developer tools.
+When a pipeline stops halfway through, how do we know what arrived and how do we recover? Try [Replay Lab](https://github.com/migdotcom/migdotcom/tree/main/projects/replay-lab) — my local demo crashes a worker after it saves an order but before it acknowledges receipt. The retry makes five deliveries for four orders. The total stays at **$27.00**.
 
 ## Selected projects
 
@@ -14,7 +14,7 @@ When a pipeline stops halfway through, how do we know what arrived and how do we
 
 A jiu-jitsu referee reviews video evidence and rules before a call can reach coaches. I tested what happens when the referee rejects, approves, amends or resubmits a decision.
 
-[Technical notes](https://github.com/migdotcom/migdotcom/blob/main/projects/referee.md) · [Code](https://github.com/migdotcom/virtual-referee-assistant)
+[Technical notes](https://github.com/migdotcom/migdotcom/blob/main/projects/referee.md) · [Detector failure cases](https://github.com/migdotcom/migdotcom/blob/main/projects/referee.md#when-does-overlap-mislead) · [Code](https://github.com/migdotcom/virtual-referee-assistant)
 
 <p align="center">
   <a href="https://raw.githubusercontent.com/migdotcom/migdotcom/main/diagrams/referee.svg?v=review21"><img src="https://raw.githubusercontent.com/migdotcom/migdotcom/main/diagrams/referee.svg?v=review21" width="720" alt="Virtual Referee Assistant: Falcon perception, rule retrieval and human review"></a>
@@ -28,7 +28,7 @@ A jiu-jitsu referee reviews video evidence and rules before a call can reach coa
 
 I distilled a wildlife audio classifier into a smaller model for CPU inference. The student retained **92.9% of the teacher’s internal validation macro-F1**. The public repo contains the earlier baseline.
 
-[Technical notes](https://github.com/migdotcom/migdotcom/blob/main/projects/birdclef.md) · [Distillation example](https://github.com/migdotcom/migdotcom/blob/main/examples/birdclef.py) · [Baseline and results](https://github.com/migdotcom/birdclef-2026)
+[Technical notes](https://github.com/migdotcom/migdotcom/blob/main/projects/birdclef.md) · [Run the CPU comparison](https://github.com/migdotcom/migdotcom/blob/main/projects/birdclef.md#train-a-small-student-on-generated-audio) · [Baseline and results](https://github.com/migdotcom/birdclef-2026)
 
 <p align="center">
   <a href="https://raw.githubusercontent.com/migdotcom/migdotcom/main/diagrams/birdclef.svg?v=review21"><img src="https://raw.githubusercontent.com/migdotcom/migdotcom/main/diagrams/birdclef.svg?v=review21" width="720" alt="BirdCLEF+ 2026: Teacher and student networks with three distillation losses"></a>
