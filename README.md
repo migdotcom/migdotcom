@@ -16,9 +16,13 @@ A jiu-jitsu referee reviews video evidence and rules before a call can reach coa
 
 [Technical notes](https://github.com/migdotcom/migdotcom/blob/main/projects/referee.md) · [Code](https://github.com/migdotcom/virtual-referee-assistant)
 
-![Virtual Referee Assistant: Falcon perception, rule retrieval and human review](https://raw.githubusercontent.com/migdotcom/migdotcom/main/diagrams/referee.svg?v=review21)
+<p align="center">
+  <a href="https://raw.githubusercontent.com/migdotcom/migdotcom/main/diagrams/referee.svg?v=review21"><img src="https://raw.githubusercontent.com/migdotcom/migdotcom/main/diagrams/referee.svg?v=review21" width="720" alt="Virtual Referee Assistant: Falcon perception, rule retrieval and human review"></a>
+</p>
 
-![Virtual Referee Assistant technical architecture](https://raw.githubusercontent.com/migdotcom/migdotcom/main/architecture/referee.svg)
+<p align="center">
+  <a href="https://raw.githubusercontent.com/migdotcom/migdotcom/main/architecture/referee.svg"><img src="https://raw.githubusercontent.com/migdotcom/migdotcom/main/architecture/referee.svg" width="720" alt="Virtual Referee Assistant technical architecture"></a>
+</p>
 
 ### BirdCLEF+ 2026
 
@@ -26,9 +30,13 @@ I distilled a wildlife audio classifier into a smaller model for CPU inference. 
 
 [Technical notes](https://github.com/migdotcom/migdotcom/blob/main/projects/birdclef.md) · [Distillation example](https://github.com/migdotcom/migdotcom/blob/main/examples/birdclef.py) · [Baseline and results](https://github.com/migdotcom/birdclef-2026)
 
-![BirdCLEF+ 2026: Teacher and student networks with three distillation losses](https://raw.githubusercontent.com/migdotcom/migdotcom/main/diagrams/birdclef.svg?v=review21)
+<p align="center">
+  <a href="https://raw.githubusercontent.com/migdotcom/migdotcom/main/diagrams/birdclef.svg?v=review21"><img src="https://raw.githubusercontent.com/migdotcom/migdotcom/main/diagrams/birdclef.svg?v=review21" width="720" alt="BirdCLEF+ 2026: Teacher and student networks with three distillation losses"></a>
+</p>
 
-![BirdCLEF+ 2026 technical architecture](https://raw.githubusercontent.com/migdotcom/migdotcom/main/architecture/birdclef.svg)
+<p align="center">
+  <a href="https://raw.githubusercontent.com/migdotcom/migdotcom/main/architecture/birdclef.svg"><img src="https://raw.githubusercontent.com/migdotcom/migdotcom/main/architecture/birdclef.svg" width="720" alt="BirdCLEF+ 2026 technical architecture"></a>
+</p>
 
 ### Warehouse slotting optimizer
 
