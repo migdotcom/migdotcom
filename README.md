@@ -9,7 +9,8 @@ I consider myself a scientist. Much of my independent work revolves around machi
 
 **I want to spend my career building things that move humanity forward.**
 
-## Here are some Selected projects.\n I have worked on more projects but these are my personal projects I maintain
+## Here are some Selected projects.
+## I have worked on more projects but these are my personal projects I maintain
 
 [Virtual Referee](#user-content-virtual-referee-assistant) · [BirdCLEF](#user-content-birdclef-2026) · [Warehouse](#user-content-warehouse-slotting-optimizer) · [OpenClaw](#user-content-engineering-with-openclaw)
 
